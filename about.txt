@@ -1,2 +1,3 @@
 Name: Iqrash Noor
 Class: BS Computer Science, Section Blue (BCS26F)
+University: PAF-IAST
